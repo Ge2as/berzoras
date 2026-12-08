@@ -1,0 +1,1 @@
+import"../chunks/GekRF-60.js";import{t as e}from"../chunks/CiLQ41dr.js";import"../chunks/CDktRtBA.js";function t(t){e(t,{lang:`en`})}export{t as component};
